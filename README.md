@@ -1,4 +1,4 @@
-## Hi, I am Kay Kwon 👋
+## Hi, I'm Kay Kwon 👋
 
 Founder at **IREO Trading**, based in Seoul. I build AI automation systems and revenue tools for small businesses, and I run them on edge infrastructure so they stay cheap and fast.
 
